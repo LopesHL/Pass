@@ -1,0 +1,17 @@
+import React from 'react';
+import { TextInput } from 'react-native';
+
+import { styles } from './BatTextInputStyle';
+
+
+interface BatTextInputProps{
+    passwor:string
+}
+
+export function BatTextInput(props : BatTextInputProps) {
+  return (
+    
+        <TextInput style={styles.inputer} placeholder='Password' value={props.passwor}/>
+    
+  );
+}
